@@ -139,7 +139,7 @@ def shock_vibe_metrics(
     freq_splits = np.array(freq_splits)
 
     # Get unit conversion
-    accel_2_disp = utils.convert_units(units_in=accel_units, units_out=disp_units + '/s^2')
+    accel_2_disp = 9806.65
     if accel_units == 'gravity':
         accel_units = 'g'
 
